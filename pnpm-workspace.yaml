@@ -37,6 +37,7 @@ allowBuilds:
   esbuild: true
   electron-winstaller: true
   '@serialport/bindings-cpp': true
+  workerd: true
 
 patchedDependencies:
   '@electron/universal@3.0.6': patches/@electron__universal@3.0.6.patch
